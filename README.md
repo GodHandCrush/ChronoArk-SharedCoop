@@ -1,24 +1,24 @@
-# 超时空方舟 · 共享小队 0.1.144 预览版
+# 超时空方舟 · 共享小队 0.1.145 预览版
 
-双人合作 Mod。两位玩家分别控制露西，共用队伍、牌库、背包和资源。
+两名玩家分别操作露西，共用队伍、牌库、背包和资源。一次安装即可使用双人联机和本机双开。
 
-## 下载
+[下载 SharedArk-0.1.145-preview.zip](https://github.com/GodHandCrush/ChronoArk-SharedCoop/releases/download/v0.1.145/SharedArk-0.1.145-preview.zip)
 
-| 文件 | 用途 | SHA-256 |
-| --- | --- | --- |
-| [SharedArk-0.1.144-preview.zip](https://github.com/GodHandCrush/ChronoArk-SharedCoop/releases/download/v0.1.144/SharedArk-0.1.144-preview.zip) | 双人联机安装包 | `63f511fd4fe54b40c8bddf7234fb37957c436d8acb289d3df341c5c15d042a86` |
-| [SharedArk-0.1.144-local-test.zip](https://github.com/GodHandCrush/ChronoArk-SharedCoop/releases/download/v0.1.144/SharedArk-0.1.144-local-test.zip) | 本机双开手测 | `d10b355207c2210f62f110906e419af039f92ad9920624430e7e08094c3a3801` |
+SHA-256  `8c3902541cbef9b5b76ebf2ebcd091585e9a9d7219db002707a302485c0037ad`
 
-## 安装与联机
+## 安装
 
-1. 退出游戏。解压联机安装包，把 `SharedArk` 文件夹放进游戏目录的 `ChronoArk_Data/StreamingAssets/Mod`。
-2. 双方使用相同版本，在原版 Mod 设置中启用「共享小队」。房主选择「创建房间」，队友选择「加入房间」。两端填写同一个房间口令，保存设置后重启游戏。
-3. 房主在原版标题画面选存档。队友留在标题画面，等待自动跟随。
-
-局域网联机时，双方填房主的局域网 IPv4 和同一个端口，默认 `34820`。通过樱花穿透时，房主填 `127.0.0.1`，建立指向该地址和本地房间端口的 **TCP** 隧道。队友在地址栏填隧道的完整 `域名:公网端口`。该配置已通过本地 TCP 中继模拟；真实樱花公网线路待跨机验证。
+1. 退出游戏。解压 ZIP，把整个 `SharedArk` 文件夹放进 `ChronoArk_Data/StreamingAssets/Mod`。
+2. 启动游戏，在原版 Mod 菜单启用「共享小队」，应用设置并重启。
 
 ## 本机双开
 
-在游戏目录外完整解压手测包，双击 `PlayLocal.cmd`。首次创建两个独立游戏副本，建议预留 21 GB。P1 房主选档，P2 队友留在标题画面，两端均由玩家操作，各自使用测试档。游戏路径与日志位置见包内 `LocalTest.txt`。
+打开「共享小队」的 Mod 设置，勾选「本机双开测试（重启时启动一次）」，应用并重启。首次准备两个测试副本，Windows 用户盘建议预留 21 GB。出现 **P1 房主** 和 **P2 队友** 后，用 P1 选存档，让 P2 留在标题界面自动跟随。两名玩家都由你操作。
 
-此下载页提供 0.1.144 预览版。请从 Release 的 **Assets** 选上表的 ZIP。
+开关启动后自动复位。测试副本、独立测试存档和日志位于 `%LOCALAPPDATA%\SharedArk\LocalTest`。下次需要双开时再次勾选。
+
+## 双人联机
+
+双方安装相同版本。局域网联机时，房主选择「创建房间」，队友选择「加入房间」。双方填写房主局域网 IPv4、同一端口和房间口令，应用后重启。房主选档，队友留在标题画面自动跟随。
+
+通过樱花穿透时，房主填 `127.0.0.1`，创建指向本机房间端口（默认 `34820`）的 **TCP** 隧道。队友将 `域名:公网端口` 填入地址栏。
